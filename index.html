@@ -1,138 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contactify</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <div class="header">
-      <div class="container">
-        <img src="assets/phone-call.png" alt="Logo" class="logo" />
-        <h1><span id="contactify">Contact</span>ify</h1>
-        <h4>Contact . Management . System</h4>
-      </div>
-    </div>
-    <div class="container">
-      <!-- Video -->
-
-      <video autoplay loop muted plays-inline>
-        <source src="assets/connect.mp4" type="video/mp4" />
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contactify</title>
+<link href="styles.css" rel="stylesheet"/>
+<meta content="bdNioslSoAn6NJJo7l3TGkG4eqJRIUrcVi1VZ9fV5u4" name="google-site-verification"/><meta content="BFA2582939AB98C81574941CA827FD33" name="msvalidate.01"/></head>
+<body>
+<div class="header">
+<div class="container">
+<img alt="Logo" class="logo" src="assets/phone-call.png"/>
+<h1><span id="contactify">Contact</span>ify</h1>
+<h4>Contact . Management . System</h4>
+</div>
+</div>
+<div class="container">
+<!-- Video -->
+<video autoplay="" loop="" muted="" plays-inline="">
+<source src="assets/connect.mp4" type="video/mp4"/>
         Your browser does not support the video tag.
       </video>
-
-      <div class="content">
-        <!-- Add contact form on the left -->
-        <div class="add-form">
-          <h2>Add New Contact</h2>
-          <form id="addContactForm">
-            <label for="name">Name:</label>
-            <input type="text" id="name" placeholder="Name" required />
-
-            <label for="email">Email:</label>
-            <input type="email" id="email" placeholder="Email" required />
-
-            <label for="phone">Phone:</label>
-            <input type="tel" id="phone" placeholder="Phone" required />
-
-            <label for="image">Image URL:</label>
-            <input type="text" id="image" placeholder="Image URL" />
-
-            <label for="location">Location:</label>
-            <input type="text" id="location" placeholder="Location" />
-
-            <button type="submit" id="addBtn">Add Contact</button>
-          </form>
-        </div>
-
-        <!-- Search bar -->
-        <div class="mn-search-ctn">
-          <div class="search-container">
-            <div class="search-bar">
-              <span id="search-span">Type here to search contact:</span>
-              <input
-                type="text"
-                id="searchInput"
-                placeholder="Search using...(name) or (email) or (number) or (location)"
-              />
-            </div>
-          </div>
-        </div>
-
-        <!-- Contact list on the right with 3 columns -->
-        <div class="contact-list">
-          <div id="contactsList">
-            <!-- Contacts will be displayed here  dynamically -->
-          </div>
-        </div>
-      </div>
-
-      <!-- Modal for editing contacts -->
-      <div id="editModal" class="modal">
-        <div class="modal-content">
-          <span class="close">&times;</span>
-          <h2>Edit Contact</h2>
-          <form id="editContactForm">
-            <input type="hidden" id="editId" />
-
-            <label for="editName">Name:</label>
-            <input
-              class="input-edit"
-              type="text"
-              id="editName"
-              placeholder="Name"
-              required
-            />
-
-            <label for="editEmail">Email:</label>
-            <input
-              class="input-edit"
-              type="email"
-              id="editEmail"
-              placeholder="Email"
-              required
-            />
-
-            <label for="editPhone">Phone:</label>
-            <input
-              class="input-edit"
-              type="tel"
-              id="editPhone"
-              placeholder="Phone"
-              required
-            />
-
-            <label for="editImage">Image URL:</label>
-            <input
-              class="input-edit"
-              type="text"
-              id="editImage"
-              placeholder="Image URL"
-            />
-
-            <label for="editLocation">Location:</label>
-            <input
-              class="input-edit"
-              type="text"
-              id="editLocation"
-              placeholder="Location"
-            />
-
-            <button type="submit" id="updateBtn">Update Contact</button>
-          </form>
-        </div>
-      </div>
-    </div>
-
-    <!-- Footer -->
-
-    <div class="ft-container">
-      <div class="ft-content">
-        <h3>Designed by &copy; code-iddih 2024</h3>
-      </div>
-    </div>
-
-    <script src="index.js"></script>
-  </body>
+<div class="content">
+<!-- Add contact form on the left -->
+<div class="add-form">
+<h2>Add New Contact</h2>
+<form id="addContactForm">
+<label for="name">Name:</label>
+<input id="name" placeholder="Name" required="" type="text"/>
+<label for="email">Email:</label>
+<input id="email" placeholder="Email" required="" type="email"/>
+<label for="phone">Phone:</label>
+<input id="phone" placeholder="Phone" required="" type="tel"/>
+<label for="image">Image URL:</label>
+<input id="image" placeholder="Image URL" type="text"/>
+<label for="location">Location:</label>
+<input id="location" placeholder="Location" type="text"/>
+<button id="addBtn" type="submit">Add Contact</button>
+</form>
+</div>
+<!-- Search bar -->
+<div class="mn-search-ctn">
+<div class="search-container">
+<div class="search-bar">
+<span id="search-span">Type here to search contact:</span>
+<input id="searchInput" placeholder="Search using...(name) or (email) or (number) or (location)" type="text"/>
+</div>
+</div>
+</div>
+<!-- Contact list on the right with 3 columns -->
+<div class="contact-list">
+<div id="contactsList">
+<!-- Contacts will be displayed here  dynamically -->
+</div>
+</div>
+</div>
+<!-- Modal for editing contacts -->
+<div class="modal" id="editModal">
+<div class="modal-content">
+<span class="close">×</span>
+<h2>Edit Contact</h2>
+<form id="editContactForm">
+<input id="editId" type="hidden"/>
+<label for="editName">Name:</label>
+<input class="input-edit" id="editName" placeholder="Name" required="" type="text"/>
+<label for="editEmail">Email:</label>
+<input class="input-edit" id="editEmail" placeholder="Email" required="" type="email"/>
+<label for="editPhone">Phone:</label>
+<input class="input-edit" id="editPhone" placeholder="Phone" required="" type="tel"/>
+<label for="editImage">Image URL:</label>
+<input class="input-edit" id="editImage" placeholder="Image URL" type="text"/>
+<label for="editLocation">Location:</label>
+<input class="input-edit" id="editLocation" placeholder="Location" type="text"/>
+<button id="updateBtn" type="submit">Update Contact</button>
+</form>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<div class="ft-container">
+<div class="ft-content">
+<h3>Designed by © code-iddih 2024</h3>
+</div>
+</div>
+<script src="index.js"></script>
+</body>
 </html>
